@@ -3,11 +3,11 @@
   "artifact": {
     "kind": "git",
     "remote": "https://github.com/CasonMo/paseo-superagent.git",
-    "commit": "7215acdbf44fd8cb2b04cee1515e9e62ff59a1f5"
+    "commit": "aea9172e918aa0f8dca95a421b87cd6992953a22"
   },
   "repository": {
     "url": "https://github.com/CasonMo/paseo-superagent",
-    "commit": "7215acdbf44fd8cb2b04cee1515e9e62ff59a1f5"
+    "commit": "aea9172e918aa0f8dca95a421b87cd6992953a22"
   },
   "categories": [
     "orchestration",

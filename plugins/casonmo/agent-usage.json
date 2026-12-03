@@ -3,11 +3,11 @@
   "artifact": {
     "kind": "git",
     "remote": "https://github.com/CasonMo/paseo-agent-usage.git",
-    "commit": "edf6e25a73e05ad82c9a63138176a2db5f725ed2"
+    "commit": "f939617cf5c00a1afd65a482395525aefa9b1517"
   },
   "repository": {
     "url": "https://github.com/CasonMo/paseo-agent-usage",
-    "commit": "edf6e25a73e05ad82c9a63138176a2db5f725ed2"
+    "commit": "f939617cf5c00a1afd65a482395525aefa9b1517"
   },
   "categories": [
     "utils",
