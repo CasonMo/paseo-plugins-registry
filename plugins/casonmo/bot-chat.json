@@ -3,11 +3,11 @@
   "artifact": {
     "kind": "git",
     "remote": "https://github.com/CasonMo/paseo-bot-chat.git",
-    "commit": "dd6188e147f57f356c079614769966c7cfaca191"
+    "commit": "8f8194823deb2c5235c6389693eda6e6f97aa029"
   },
   "repository": {
     "url": "https://github.com/CasonMo/paseo-bot-chat",
-    "commit": "dd6188e147f57f356c079614769966c7cfaca191"
+    "commit": "8f8194823deb2c5235c6389693eda6e6f97aa029"
   },
   "categories": [
     "sidebar",
